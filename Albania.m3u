@@ -1,0 +1,605 @@
+#EXTM3U
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="topchannel.al" tvg-name="Top Channel FHD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/top-channel-al.png" group-title="Albania",Top Channel FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794070.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="topchannel.al" tvg-name="Top Channel HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/top-channel-al.png" group-title="Albania",Top Channel HD AL
+http://lordstreams.live:80/live/Delta/Delta/794068.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="klankosova.al" tvg-name="Klan TV AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/tv-klan-al.png" group-title="Albania",Klan TV AL
+http://lordstreams.live:80/live/Delta/Delta/794067.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="klankosova.al" tvg-name="Klan TV FHD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/tv-klan-al.png" group-title="Albania",Klan TV FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794066.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="vizionplus.al" tvg-name="Vizion Plus FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/vizion-plus-al.png" group-title="Albania",Vizion Plus FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794065.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="vizionplus.al" tvg-name="Vizion Plus HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Vizion%20Plus%20FHD%20AL%20(Copy).png" group-title="Albania",Vizion Plus HD AL
+http://lordstreams.live:80/live/Delta/Delta/794064.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtsh1.al" tvg-name="RTSH 1 AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/rtsh1-al.png" group-title="Albania",RTSH 1 AL
+http://lordstreams.live:80/live/Delta/Delta/794063.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtsh1.al" tvg-name="RTSH 1 FHD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/rtsh1-al.png" group-title="Albania",RTSH 1 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794062.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="klanplus.al" tvg-name="Klan Plus AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/klanplus-al.png" group-title="Albania",Klan Plus AL
+http://lordstreams.live:80/live/Delta/Delta/794061.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="klanplus.al" tvg-name="Klan Plus FHD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/klanplus-al.png" group-title="Albania",Klan Plus FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794060.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Report TV AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/report-tv-hd-al.png" group-title="Albania",Report TV AL
+http://lordstreams.live:80/live/Delta/Delta/794059.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Report TV HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/report-tv-hd-al.png" group-title="Albania",Report TV HD AL
+http://lordstreams.live:80/live/Delta/Delta/794058.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="news24.al" tvg-name="News 24 AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/news24-al.png" group-title="Albania",News 24 AL
+http://lordstreams.live:80/live/Delta/Delta/794057.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="news24.al" tvg-name="News 24 FHD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/news24-al.png" group-title="Albania",News 24 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794056.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="oranews.al" tvg-name="Ora News FHD AL" tvg-logo="http://138.199.27.237:8080/ALBANIA/ORANEWS.png" group-title="Albania",Ora News FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794055.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="abcnews.al" tvg-name="ABC News HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/ABC%20News%20AL%20(Copy).png" group-title="Albania",ABC News HD AL
+http://lordstreams.live:80/live/Delta/Delta/794054.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="eurosport.al" tvg-name="Euronews Albania HD AL" tvg-logo="https://logo.m3uassets.com/euronewsalbania.png" group-title="Albania",Euronews Albania HD AL
+http://lordstreams.live:80/live/Delta/Delta/794053.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="topnews.al" tvg-name="Top News AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Top%20News%20AL%20(Copy).png" group-title="Albania",Top News AL
+http://lordstreams.live:80/live/Delta/Delta/794052.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="topnews.al" tvg-name="Top News HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Top%20News%20HD%20AL%20(Copy).png" group-title="Albania",Top News HD AL
+http://lordstreams.live:80/live/Delta/Delta/794051.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtsh24.al" tvg-name="RTSH 24 HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/rtsh-24-al.png" group-title="Albania",RTSH 24 HD AL
+http://lordstreams.live:80/live/Delta/Delta/794050.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtsh2.al" tvg-name="RTSH 2 FHD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/rtsh2-al.png" group-title="Albania",RTSH 2 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794049.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtsh2.al" tvg-name="RTSH 2 HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/rtsh2-al.png" group-title="Albania",RTSH 2 HD AL
+http://lordstreams.live:80/live/Delta/Delta/794048.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtsh3.al" tvg-name="RTSH 3 HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/rtsh3-al.png" group-title="Albania",RTSH 3 HD AL
+http://lordstreams.live:80/live/Delta/Delta/794047.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtshfilm.al" tvg-name="RTSH Film HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/rtsh-film-al.png" group-title="Albania",RTSH Film HD AL
+http://lordstreams.live:80/live/Delta/Delta/794046.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Big Brother 1 FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Big%20Brother%20Kosova%202%20FHD%20AL%20(Copy).png" group-title="Albania",Big Brother 1 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794045.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Big Brother 2 FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Big%20Brother%20Kosova%202%20FHD%20AL%20(Copy).png" group-title="Albania",Big Brother 2 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794044.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Big Brother Kosova 1 FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Big%20Brother%20Kosova%202%20FHD%20AL%20(Copy).png" group-title="Albania",Big Brother Kosova 1 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794043.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Big Brother Kosova 2 FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Big%20Brother%20Kosova%202%20FHD%20AL%20(Copy).png" group-title="Albania",Big Brother Kosova 2 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794042.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Top Estrada TV HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Top%20Estrada%20TV%20HD%20AL%20(Copy).png" group-title="Albania",Top Estrada TV HD AL
+http://lordstreams.live:80/live/Delta/Delta/794041.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Kafeneja Jone FHD AL" tvg-logo="" group-title="Albania",Kafeneja Jone FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794040.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Stupcat 24/7 FHD AL" tvg-logo="" group-title="Albania",Stupcat 24/7 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794039.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="X Humor HD AL" tvg-logo="https://logo.m3uassets.com/xhumor.png" group-title="Albania",X Humor HD AL
+http://lordstreams.live:80/live/Delta/Delta/794038.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Humor FHD AL" tvg-logo="" group-title="Albania",Humor FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794037.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Comedy FHD AL" tvg-logo="" group-title="Albania",Comedy FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794036.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringcomedy.al" tvg-name="Tring Comedy AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Tring%20Comedy%20AL%20(Copy).png" group-title="Albania",Tring Comedy AL
+http://lordstreams.live:80/live/Delta/Delta/794035.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="filmhits.al" tvg-name="Film Hits AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Film%20Hits%20AL%20(Copy).png" group-title="Albania",Film Hits AL
+http://lordstreams.live:80/live/Delta/Delta/794034.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="filmhits.al" tvg-name="Film Hits FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Film%20Hits%20AL%20(Copy).png" group-title="Albania",Film Hits FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794033.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="filmnje.al" tvg-name="Film Nje FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Film%20Nje%20FHD%20AL%20(Copy).png" group-title="Albania",Film Nje FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794032.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="filmnje.al" tvg-name="Film Nje HD" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Film%20Nje%20HD.png" group-title="Albania",Film Nje HD
+http://lordstreams.live:80/live/Delta/Delta/794031.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="filmdy.al" tvg-name="Film Dy FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Film%20Dy%20FHD%20AL%20(Copy).png" group-title="Albania",Film Dy FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794030.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="filmaksion.al" tvg-name="Film Aksion AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/film-aksion-al%20(Copy).png" group-title="Albania",Film Aksion AL
+http://lordstreams.live:80/live/Delta/Delta/794029.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="filmaksion.al" tvg-name="Film Aksion FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/film-aksion-al%20(Copy).png" group-title="Albania",Film Aksion FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794028.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="filmkomedi.al" tvg-name="Film Komedi HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/comedy%20(Copy).png" group-title="Albania",Film Komedi HD AL
+http://lordstreams.live:80/live/Delta/Delta/794027.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="filmthriller.al" tvg-name="Film Thriller HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Film%20Thriller%20AL%20(Copy).png" group-title="Albania",Film Thriller HD AL
+http://lordstreams.live:80/live/Delta/Delta/794026.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="eurofilm.al" tvg-name="Euro Film 4 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Euro%20Film%20HD%20AL%20(Copy).png" group-title="Albania",Euro Film 4 HD AL
+http://lordstreams.live:80/live/Delta/Delta/794025.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="eurofilm.al" tvg-name="Euro Film HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Euro%20Film%20HD%20AL%20(Copy).png" group-title="Albania",Euro Film HD AL
+http://lordstreams.live:80/live/Delta/Delta/794024.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Sky Aksion HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Sky%20Aksion%20AL%20(Copy).png" group-title="Albania",Sky Aksion HD AL
+http://lordstreams.live:80/live/Delta/Delta/794023.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Sky Komedi HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Sky%20Komedi%20AL%20(Copy).png" group-title="Albania",Sky Komedi HD AL
+http://lordstreams.live:80/live/Delta/Delta/794022.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Sky Max HD AL" tvg-logo="https://www.lyngsat-logo.com/logo/tv/mm/max-hd-al.png" group-title="Albania",Sky Max HD AL
+http://lordstreams.live:80/live/Delta/Delta/794021.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringaction.al" tvg-name="Tring Action FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Tring%20Action%20FHD%20AL%20(Copy).png" group-title="Albania",Tring Action FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794020.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Tring Series HD AL" tvg-logo="" group-title="Albania",Tring Series HD AL
+http://lordstreams.live:80/live/Delta/Delta/794019.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="kino1.al" tvg-name="Art Kino 1 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Art%20Kino%201%20HD%20AL%20(Copy).png" group-title="Albania",Art Kino 1 HD AL
+http://lordstreams.live:80/live/Delta/Delta/794018.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="kino2.al" tvg-name="Art Kino 2 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/art%20kino%202%20(Copy).png" group-title="Albania",Art Kino 2 HD AL
+http://lordstreams.live:80/live/Delta/Delta/794017.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Art Kino 3 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/art%20kino%203%20(Copy).png" group-title="Albania",Art Kino 3 HD AL
+http://lordstreams.live:80/live/Delta/Delta/794016.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Digi Gold 1 FHD AL" tvg-logo="" group-title="Albania",Digi Gold 1 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794015.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Digi Gold 2 FHD AL" tvg-logo="" group-title="Albania",Digi Gold 2 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794014.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Digi Gold 3 FHD AL" tvg-logo="" group-title="Albania",Digi Gold 3 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794013.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Digi Gold 4 FHD AL" tvg-logo="" group-title="Albania",Digi Gold 4 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794012.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Digi Gold FHD AL" tvg-logo="" group-title="Albania",Digi Gold FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794011.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Alb Action HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/action1%20(Copy).png" group-title="Albania",Alb Action HD AL
+http://lordstreams.live:80/live/Delta/Delta/794010.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Action FHD AL" tvg-logo="" group-title="Albania",Action FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794009.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="filmthriller.al" tvg-name="Alb Thriller HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Alb%20Thriller%20HD%20AL%20(Copy).png" group-title="Albania",Alb Thriller HD AL
+http://lordstreams.live:80/live/Delta/Delta/794008.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="filmthriller.al" tvg-name="Thriller FHD AL" tvg-logo="" group-title="Albania",Thriller FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794007.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Western FHD AL" tvg-logo="" group-title="Albania",Western FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794006.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="X Western HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/X%20Western%20HD%20AL%20(Copy).png" group-title="Albania",X Western HD AL
+http://lordstreams.live:80/live/Delta/Delta/794005.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Drama FHD AL" tvg-logo="" group-title="Albania",Drama FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794004.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="kanalddrama.al" tvg-name="Kanal D Drama FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Kanal%20D%20Drama%20FHD%20AL%20(Copy).png" group-title="Albania",Kanal D Drama FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794003.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="National Geographic FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/natgeo%20(Copy).png" group-title="Albania",National Geographic FHD AL
+http://lordstreams.live:80/live/Delta/Delta/794002.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Discovery Channel HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Discovery%20Channel%20AL%20(2)%20(Copy).png" group-title="Albania",Discovery Channel HD AL
+http://lordstreams.live:80/live/Delta/Delta/794001.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Animal Planet HD AL" tvg-logo="" group-title="Albania",Animal Planet HD AL
+http://lordstreams.live:80/live/Delta/Delta/794000.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="exphistori.al" tvg-name="Exp Histori AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/X%20Histori%20HD%20AL%20(Copy).png" group-title="Albania",Exp Histori AL
+http://lordstreams.live:80/live/Delta/Delta/793999.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="exphistori.al" tvg-name="Exp Histori HD AL" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_explorer_histori.png" group-title="Albania",Exp Histori HD AL
+http://lordstreams.live:80/live/Delta/Delta/793998.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="expnatyra.al" tvg-name="Exp Natyra AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/X%20Natyra%20HD%20AL%20(Copy).png" group-title="Albania",Exp Natyra AL
+http://lordstreams.live:80/live/Delta/Delta/793997.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="expnatyra.al" tvg-name="Exp Natyra HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Exp%20Natyra%20HD%20AL%20(Copy).jpg" group-title="Albania",Exp Natyra HD AL
+http://lordstreams.live:80/live/Delta/Delta/793996.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="expshkence.al" tvg-name="Exp Shkence AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Exp%20Shkence%20AL%20(Copy).png" group-title="Albania",Exp Shkence AL
+http://lordstreams.live:80/live/Delta/Delta/793995.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="travelchannel.al" tvg-name="Travel Channel HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Travel%20Channel%20HD%20AL%20(Copy).png" group-title="Albania",Travel Channel HD AL
+http://lordstreams.live:80/live/Delta/Delta/793994.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="living.al" tvg-name="Living FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Living%20FHD%20AL%20(Copy).png" group-title="Albania",Living FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793993.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="living.al" tvg-name="Living HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/living-tv-logo%20(1)%20(Copy).png" group-title="Albania",Living HD AL
+http://lordstreams.live:80/live/Delta/Delta/793992.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Doc 1 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Doc%202%20HD%20AL%20(Copy).png" group-title="Albania",Doc 1 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793991.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Doc 2 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Doc%202%20HD%20AL%20(Copy).png" group-title="Albania",Doc 2 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793990.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="GEO HD AL" tvg-logo="" group-title="Albania",GEO HD AL
+http://lordstreams.live:80/live/Delta/Delta/793989.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="National Geo Wild HD AL" tvg-logo="" group-title="Albania",National Geo Wild HD AL
+http://lordstreams.live:80/live/Delta/Delta/793988.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="bangbang.al" tvg-name="Bang Bang AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Bang%20Bang%20AL%20(Copy).png" group-title="Albania",Bang Bang AL
+http://lordstreams.live:80/live/Delta/Delta/793987.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtshfemijë.al" tvg-name="RTSH Fëmijë AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/rtsh-femije-al.png" group-title="Albania",RTSH Fëmijë AL
+http://lordstreams.live:80/live/Delta/Delta/793986.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="cufotv.al" tvg-name="Çufo AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/%c3%87ufo%20HD%20AL%20(Copy).png" group-title="Albania",Çufo AL
+http://lordstreams.live:80/live/Delta/Delta/793985.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="cufotv.al" tvg-name="Çufo HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/%c3%87ufo%20HD%20AL%20(Copy).png" group-title="Albania",Çufo HD AL
+http://lordstreams.live:80/live/Delta/Delta/793984.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="juniortv.al" tvg-name="Junior TV HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Junior%20TV%20HD%20AL%20(Copy).png" group-title="Albania",Junior TV HD AL
+http://lordstreams.live:80/live/Delta/Delta/793983.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="21junior.al" tvg-name="RTV21 Junior HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/rtv-21%20(Copy).png" group-title="Albania",RTV21 Junior HD AL
+http://lordstreams.live:80/live/Delta/Delta/793982.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringtring.al" tvg-name="Tring Tring HD AL" tvg-logo="https://i.postimg.cc/J761F2jv/Tring-tring.png" group-title="Albania",Tring Tring HD AL
+http://lordstreams.live:80/live/Delta/Delta/793981.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Baby TV HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Baby%20TV%20AL%20(Copy).png" group-title="Albania",Baby TV HD AL
+http://lordstreams.live:80/live/Delta/Delta/793980.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Duck TV HD AL" tvg-logo="" group-title="Albania",Duck TV HD AL
+http://lordstreams.live:80/live/Delta/Delta/793979.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="mymusic.al" tvg-name="My Music AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Music%20AL%20(Copy).png" group-title="Albania",My Music AL
+http://lordstreams.live:80/live/Delta/Delta/793978.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="mymusic.al" tvg-name="My Music HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/My%20Music%20HD%20AL%20(Copy).png" group-title="Albania",My Music HD AL
+http://lordstreams.live:80/live/Delta/Delta/793977.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Alb Hits AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/hitsa%20(Copy).png" group-title="Albania",Alb Hits AL
+http://lordstreams.live:80/live/Delta/Delta/793976.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Alb Folk AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Alb%20Folk%20AL%20(Copy).png" group-title="Albania",Alb Folk AL
+http://lordstreams.live:80/live/Delta/Delta/793975.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Folk + FHD AL" tvg-logo="https://logo.m3uassets.com/folk.png" group-title="Albania",Folk + FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793974.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Folk + HD AL" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ff/folk-plus-al.png" group-title="Albania",Folk + HD AL
+http://lordstreams.live:80/live/Delta/Delta/793973.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="STV Folk AL" tvg-logo="https://i.postimg.cc/x15dKzfW/STV-folk.png" group-title="Albania",STV Folk AL
+http://lordstreams.live:80/live/Delta/Delta/793972.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="BBF Music AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/BBF%20Music%20AL%20(Copy).png" group-title="Albania",BBF Music AL
+http://lordstreams.live:80/live/Delta/Delta/793971.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="BBF Music HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/BBF%20Music%20AL%20(Copy).png" group-title="Albania",BBF Music HD AL
+http://lordstreams.live:80/live/Delta/Delta/793970.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="muse.al" tvg-name="Muse AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Muse%20AL%20(Copy).png" group-title="Albania",Muse AL
+http://lordstreams.live:80/live/Delta/Delta/793969.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="jolly.al" tvg-name="Jolly AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/jolly%20(Copy).png" group-title="Albania",Jolly AL
+http://lordstreams.live:80/live/Delta/Delta/793968.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="jolly.al" tvg-name="Jolly FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/jolly%20(Copy).png" group-title="Albania",Jolly FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793967.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="20 HD AL" tvg-logo="" group-title="Albania",20 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793966.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="24 Kitchen HD AL" tvg-logo="" group-title="Albania",24 Kitchen HD AL
+http://lordstreams.live:80/live/Delta/Delta/793965.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="A Mol TV HD AL" tvg-logo="" group-title="Albania",A Mol TV HD AL
+http://lordstreams.live:80/live/Delta/Delta/793964.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Alb Dreams HD AL" tvg-logo="" group-title="Albania",Alb Dreams HD AL
+http://lordstreams.live:80/live/Delta/Delta/793963.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Alb Kanale Music TV HD AL" tvg-logo="https://logo.m3uassets.com/albkanalemusictv.png" group-title="Albania",Alb Kanale Music TV HD AL
+http://lordstreams.live:80/live/Delta/Delta/793962.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="AlbKanale Music TV HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Music%20AL%20(Copy).png" group-title="Albania",AlbKanale Music TV HD AL
+http://lordstreams.live:80/live/Delta/Delta/793961.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Albuk FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Albuk%20FHD%20AL%20(Copy).png" group-title="Albania",Albuk FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793960.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="alsatm.al" tvg-name="Alsat M AL" tvg-logo="https://i.postimg.cc/zBgJxkTW/Alsat-M.png" group-title="Albania",Alsat M AL
+http://lordstreams.live:80/live/Delta/Delta/793959.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="alsatm.al" tvg-name="Alsat M AL [EST]" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Alsat%20M%20AL%20%5bEST%5d%20(Copy).png" group-title="Albania",Alsat M AL [EST]
+http://lordstreams.live:80/live/Delta/Delta/793958.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="alsatm.al" tvg-name="Alsat M FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Alsat%20M%20FHD%20AL%20(Copy).png" group-title="Albania",Alsat M FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793957.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Art Doku 1 HD AL" tvg-logo="http://138.199.27.237:8080/ALBANIA/ARTANEWS.png" group-title="Albania",Art Doku 1 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793956.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Art Doku 2 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Art%20Doku%202%20HD%20AL%20(Copy).png" group-title="Albania",Art Doku 2 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793955.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tvarta.al" tvg-name="Arta News FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Arta%20News%20FHD%20AL%20(Copy).png" group-title="Albania",Arta News FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793954.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="atv.al" tvg-name="ATV HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/ATV%20HD%20AL%20(Copy).png" group-title="Albania",ATV HD AL
+http://lordstreams.live:80/live/Delta/Delta/793953.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="BBC World HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/BBC%20World%20HD%20AL%20(Copy).png" group-title="Albania",BBC World HD AL
+http://lordstreams.live:80/live/Delta/Delta/793952.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Besa TV AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Besa%20TV%20AL%20(Copy).png" group-title="Albania",Besa TV AL
+http://lordstreams.live:80/live/Delta/Delta/793951.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Channel One FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Channel%20One%20FHD%20AL%20(Copy).png" group-title="Albania",Channel One FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793950.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="CNA FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Dukagjini%20AL%20(Copy).png" group-title="Albania",CNA FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793949.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Cnn A2 HD AL" tvg-logo="https://www.lyngsat-logo.com/logo/tv/aa/a2-al.png" group-title="Albania",Cnn A2 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793948.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Dasma TV AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/dasma%20(Copy).png" group-title="Albania",Dasma TV AL
+http://lordstreams.live:80/live/Delta/Delta/793947.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Dielli TV AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Dielli%20TV%20AL%20(Copy).png" group-title="Albania",Dielli TV AL
+http://lordstreams.live:80/live/Delta/Delta/793946.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Dizi HD AL" tvg-logo="" group-title="Albania",Dizi HD AL
+http://lordstreams.live:80/live/Delta/Delta/793945.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Drita TV HD AL" tvg-logo="https://logo.m3uassets.com/dritatv.png" group-title="Albania",Drita TV HD AL
+http://lordstreams.live:80/live/Delta/Delta/793944.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tvdukagjini.al" tvg-name="Dukagjini FHD AL" tvg-logo="https://s2.gifyu.com/images/DUKAGJINI.png" group-title="Albania",Dukagjini FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793943.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Elrodi TV AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Elrodi%20TV%20AL%20(Copy).png" group-title="Albania",Elrodi TV AL
+http://lordstreams.live:80/live/Delta/Delta/793942.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Elvis Naçi FHD AL" tvg-logo="" group-title="Albania",Elvis Naçi FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793941.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="family.al" tvg-name="Family FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/family-tv-logo%20(Copy).png" group-title="Albania",Family FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793940.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="faxnews.al" tvg-name="Fax News AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Fax%20News%20AL%20(Copy).png" group-title="Albania",Fax News AL
+http://lordstreams.live:80/live/Delta/Delta/793939.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Festa FHD AL" tvg-logo="" group-title="Albania",Festa FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793938.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="filmautor.al" tvg-name="Film Autor HD AL" tvg-logo="https://logo.m3uassets.com/filmautor.png" group-title="Albania",Film Autor HD AL
+http://lordstreams.live:80/live/Delta/Delta/793937.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="filmdrame.al" tvg-name="Film Dramë HD AL" tvg-logo="https://logo.m3uassets.com/filmdram.png" group-title="Albania",Film Dramë HD AL
+http://lordstreams.live:80/live/Delta/Delta/793936.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Film Stinet HD AL" tvg-logo="" group-title="Albania",Film Stinet HD AL
+http://lordstreams.live:80/live/Delta/Delta/793935.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="firstchannel.al" tvg-name="First Channel AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/First%20Channel%20AL%20(Copy).png" group-title="Albania",First Channel AL
+http://lordstreams.live:80/live/Delta/Delta/793934.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="foxcrime.al" tvg-name="Fox Crime AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Fox%20Crime%20AL%20(Copy).png" group-title="Albania",Fox Crime AL
+http://lordstreams.live:80/live/Delta/Delta/793933.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="foxlife.al" tvg-name="Fox Life AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/fox%20life%20(Copy).png" group-title="Albania",Fox Life AL
+http://lordstreams.live:80/live/Delta/Delta/793932.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="foxlife.al" tvg-name="Fox Life HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/fox%20life%20(Copy).png" group-title="Albania",Fox Life HD AL
+http://lordstreams.live:80/live/Delta/Delta/793931.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="fox.al" tvg-name="Fox Movies AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Fox%20Movies%20AL%20(1)%20(Copy).png" group-title="Albania",Fox Movies AL
+http://lordstreams.live:80/live/Delta/Delta/793930.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="fox.al" tvg-name="Fox TV AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Fox%20TV%20HD%20AL%20(Copy).png" group-title="Albania",Fox TV AL
+http://lordstreams.live:80/live/Delta/Delta/793929.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="fox.al" tvg-name="Fox TV HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Fox%20TV%20HD%20AL%20(Copy).png" group-title="Albania",Fox TV HD AL
+http://lordstreams.live:80/live/Delta/Delta/793928.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Gold HD AL" tvg-logo="" group-title="Albania",Gold HD AL
+http://lordstreams.live:80/live/Delta/Delta/793927.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Hindi 1 FHD AL" tvg-logo="" group-title="Albania",Hindi 1 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793926.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Hindi 2 FHD AL" tvg-logo="" group-title="Albania",Hindi 2 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793925.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Islam FHD AL" tvg-logo="" group-title="Albania",Islam FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793924.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="kanal10.al" tvg-name="Kanal 10 FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/kanal_10_se%20(Copy).png" group-title="Albania",Kanal 10 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793923.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="klankosova.al" tvg-name="Klan Kosova FHD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/klan-kosova-al.png" group-title="Albania",Klan Kosova FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793922.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="arenasport1.al" tvg-name="Klan Macedonia AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/klan-macedonia-al.png" group-title="Albania",Klan Macedonia AL
+http://lordstreams.live:80/live/Delta/Delta/793921.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="arenasport1.al" tvg-name="Klan Macedonia HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/klan-macedonia-al.png" group-title="Albania",Klan Macedonia HD AL
+http://lordstreams.live:80/live/Delta/Delta/793920.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Kopliku FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Kopliku%20FHD%20AL%20(Copy).png" group-title="Albania",Kopliku FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793919.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="KS Filma24 Romance AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/KS%20Filma24%20Romance%20AL%20(Copy).png" group-title="Albania",KS Filma24 Romance AL
+http://lordstreams.live:80/live/Delta/Delta/793918.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="ktv.al" tvg-name="KTV FHD AL" tvg-logo="http://138.199.27.237:8080/ALBANIA/KTVHD.png" group-title="Albania",KTV FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793917.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Max HD AL" tvg-logo="" group-title="Albania",Max HD AL
+http://lordstreams.live:80/live/Delta/Delta/793916.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Meka TV AL" tvg-logo="" group-title="Albania",Meka TV AL
+http://lordstreams.live:80/live/Delta/Delta/793915.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Mekke Live HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Mekke%20Live%20HD%20AL.png" group-title="Albania",Mekke Live HD AL
+http://lordstreams.live:80/live/Delta/Delta/793914.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="mtvlive.al" tvg-name="MTV Kosova HD AL" tvg-logo="" group-title="Albania",MTV Kosova HD AL
+http://lordstreams.live:80/live/Delta/Delta/793913.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Opinioni AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/opinion%20(Copy).png" group-title="Albania",Opinioni AL
+http://lordstreams.live:80/live/Delta/Delta/793912.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="peacetv.al" tvg-name="Peace TV HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Peace%20TV%20AL%20(1)%20(Copy).png" group-title="Albania",Peace TV HD AL
+http://lordstreams.live:80/live/Delta/Delta/793911.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Premium 1 FHD AL" tvg-logo="" group-title="Albania",Premium 1 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793910.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Premium 2 FHD AL" tvg-logo="" group-title="Albania",Premium 2 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793909.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Premium 3 FHD AL" tvg-logo="" group-title="Albania",Premium 3 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793908.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Premium 4 FHD AL" tvg-logo="" group-title="Albania",Premium 4 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793907.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Premium 5 FHD AL" tvg-logo="" group-title="Albania",Premium 5 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793906.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtk.al" tvg-name="RTK 1 AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/RTK%201%20FHD%20AL%20(Copy).png" group-title="Albania",RTK 1 AL
+http://lordstreams.live:80/live/Delta/Delta/793905.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtk.al" tvg-name="RTK 1 AL [EST]" tvg-logo="https://i.postimg.cc/FsKy1dvc/RTK-1.jpg" group-title="Albania",RTK 1 AL [EST]
+http://lordstreams.live:80/live/Delta/Delta/793904.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtk.al" tvg-name="RTK 1 FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/RTK%201%20FHD%20AL%20(Copy).png" group-title="Albania",RTK 1 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793903.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtk2.al" tvg-name="RTK 2 AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/RTK%202%20AL%20(Copy).png" group-title="Albania",RTK 2 AL
+http://lordstreams.live:80/live/Delta/Delta/793902.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtk3.al" tvg-name="RTK 3 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/RTK%203%20HD%20AL%20(Copy).png" group-title="Albania",RTK 3 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793901.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtk4.al" tvg-name="RTK 4 AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/rkt%204%20(Copy).png" group-title="Albania",RTK 4 AL
+http://lordstreams.live:80/live/Delta/Delta/793900.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtshgjirokastra.al" tvg-name="RTSH Gjirokastra AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/RTSH%20Gjirokastra%20AL%20(Copy).png" group-title="Albania",RTSH Gjirokastra AL
+http://lordstreams.live:80/live/Delta/Delta/793899.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtshkorça.al" tvg-name="RTSH Korça AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/RTSH%20Kor%c3%a7a%20AL%20(Copy).png" group-title="Albania",RTSH Korça AL
+http://lordstreams.live:80/live/Delta/Delta/793898.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtshmuzikë.al" tvg-name="RTSH Muzike AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/rtsh-muzike-al.png" group-title="Albania",RTSH Muzike AL
+http://lordstreams.live:80/live/Delta/Delta/793897.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtshmuzikë.al" tvg-name="RTSH Muzike HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/rtsh-muzike-al.png" group-title="Albania",RTSH Muzike HD AL
+http://lordstreams.live:80/live/Delta/Delta/793896.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtshplus.al" tvg-name="RTSH PRTSH Plus AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/rtsh-plus-al.png" group-title="Albania",RTSH PRTSH Plus AL
+http://lordstreams.live:80/live/Delta/Delta/793895.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtshshqip.al" tvg-name="RTSH Shqip AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/rtsh-shqip-al.png" group-title="Albania",RTSH Shqip AL
+http://lordstreams.live:80/live/Delta/Delta/793894.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtshshqip.al" tvg-name="RTSH Shqip HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/rtsh-shqip-al.png" group-title="Albania",RTSH Shqip HD AL
+http://lordstreams.live:80/live/Delta/Delta/793893.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="RTV Fontana HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/RTV%20Fontana%20HD%20AL%20(Copy).png" group-title="Albania",RTV Fontana HD AL
+http://lordstreams.live:80/live/Delta/Delta/793892.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="RTV Islam HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/RTV%20Islam%20AL.png" group-title="Albania",RTV Islam HD AL
+http://lordstreams.live:80/live/Delta/Delta/793891.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="RTV Pendimi HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/RTV%20Pendimi%20HD%20AL.png" group-title="Albania",RTV Pendimi HD AL
+http://lordstreams.live:80/live/Delta/Delta/793890.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtv21.al" tvg-name="RTV21 AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/RTV21%20AL%20(Copy).png" group-title="Albania",RTV21 AL
+http://lordstreams.live:80/live/Delta/Delta/793889.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtv21.al" tvg-name="RTV21 AL [EST]" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/rtv-21%20(Copy).png" group-title="Albania",RTV21 AL [EST]
+http://lordstreams.live:80/live/Delta/Delta/793888.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtv21m.al" tvg-name="RTV21 M AL [EST]" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/tv21-logo-white%20(1)%20(Copy).png" group-title="Albania",RTV21 M AL [EST]
+http://lordstreams.live:80/live/Delta/Delta/793887.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtv21m.al" tvg-name="RTV21 M FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/rtv-21%20(Copy).png" group-title="Albania",RTV21 M FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793886.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtv21m.al" tvg-name="RTV21 Maqedonia AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/RTV21%20AL%20(Copy).png" group-title="Albania",RTV21 Maqedonia AL
+http://lordstreams.live:80/live/Delta/Delta/793885.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtv21m.al" tvg-name="RTV21 Mix AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/mix%2021%20(Copy).png" group-title="Albania",RTV21 Mix AL
+http://lordstreams.live:80/live/Delta/Delta/793884.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtv21m.al" tvg-name="RTV21 Mix FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/rtv-21%20(Copy).png" group-title="Albania",RTV21 Mix FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793883.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtshplus.al" tvg-name="RTV21 Plus HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/rtv-21%20(Copy).png" group-title="Albania",RTV21 Plus HD AL
+http://lordstreams.live:80/live/Delta/Delta/793882.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="RTV21 Popullore AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/rtv-21%20(Copy).png" group-title="Albania",RTV21 Popullore AL
+http://lordstreams.live:80/live/Delta/Delta/793881.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="RTV21 Popullore FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/rtv-21%20(Copy).png" group-title="Albania",RTV21 Popullore FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793880.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Scan TV FHD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/scan-tv-al.png" group-title="Albania",Scan TV FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793879.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtshshqip.al" tvg-name="Shqip FHD AL" tvg-logo="" group-title="Albania",Shqip FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793878.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Sky 7 HD AL" tvg-logo="" group-title="Albania",Sky 7 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793877.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Sky Dramë AL" tvg-logo="https://laredocordcutters.com/logos/tiv2/digitalbfilmdrame.png" group-title="Albania",Sky Dramë AL
+http://lordstreams.live:80/live/Delta/Delta/793876.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Sky Novela HD AL" tvg-logo="" group-title="Albania",Sky Novela HD AL
+http://lordstreams.live:80/live/Delta/Delta/793875.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Sky Planet HD AL" tvg-logo="" group-title="Albania",Sky Planet HD AL
+http://lordstreams.live:80/live/Delta/Delta/793874.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Sky Shkence AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Sky%20Shkence%20AL%20(Copy).png" group-title="Albania",Sky Shkence AL
+http://lordstreams.live:80/live/Delta/Delta/793873.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Sky Shqip HD AL" tvg-logo="" group-title="Albania",Sky Shqip HD AL
+http://lordstreams.live:80/live/Delta/Delta/793872.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Sky Star HD AL" tvg-logo="" group-title="Albania",Sky Star HD AL
+http://lordstreams.live:80/live/Delta/Delta/793871.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="sofia.al" tvg-name="Sofia TV HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Sofia%20TV%20AL%20(Copy).png" group-title="Albania",Sofia TV HD AL
+http://lordstreams.live:80/live/Delta/Delta/793870.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Star Channel HD AL" tvg-logo="" group-title="Albania",Star Channel HD AL
+http://lordstreams.live:80/live/Delta/Delta/793869.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Star Crime HD AL" tvg-logo="" group-title="Albania",Star Crime HD AL
+http://lordstreams.live:80/live/Delta/Delta/793868.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Star Life HD AL" tvg-logo="" group-title="Albania",Star Life HD AL
+http://lordstreams.live:80/live/Delta/Delta/793867.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="stinet.al" tvg-name="Stinet AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Stinet%20AL%20(Copy).png" group-title="Albania",Stinet AL
+http://lordstreams.live:80/live/Delta/Delta/793866.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Supersonic TV AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Supersonic%20TV%20AL%20(Copy).gif" group-title="Albania",Supersonic TV AL
+http://lordstreams.live:80/live/Delta/Delta/793865.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="syritv.al" tvg-name="Syri TV AL" tvg-logo="http://logo.protv.cc/picons/logos/alalam.jpg" group-title="Albania",Syri TV AL
+http://lordstreams.live:80/live/Delta/Delta/793864.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="t.al" tvg-name="T AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/T%20AL%20(Copy).png" group-title="Albania",T AL
+http://lordstreams.live:80/live/Delta/Delta/793863.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="t.al" tvg-name="T FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/T%20AL%20(Copy).png" group-title="Albania",T FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793862.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="t.al" tvg-name="T HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/T%20AL%20(Copy).png" group-title="Albania",T HD AL
+http://lordstreams.live:80/live/Delta/Delta/793861.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="t7.al" tvg-name="T7 AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/T7%20FHD%20AL%20(Copy).png" group-title="Albania",T7 AL
+http://lordstreams.live:80/live/Delta/Delta/793860.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="t7.al" tvg-name="T7 FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/T7%20FHD%20AL%20(Copy).png" group-title="Albania",T7 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793859.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="TDC FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/TDC%20FHD%20AL%20(Copy).png" group-title="Albania",TDC FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793858.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Tele One 3 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/tele%203%20(Copy).png" group-title="Albania",Tele One 3 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793857.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Tele One 4 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/tele%204%20(Copy).png" group-title="Albania",Tele One 4 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793856.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Tele One 5 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/tele%205%20(Copy).png" group-title="Albania",Tele One 5 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793855.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Tele One 6 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/tele%206%20(Copy).png" group-title="Albania",Tele One 6 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793854.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tematv.al" tvg-name="Tema TV AL" tvg-logo="http://138.199.27.237:8080/ALBANIA/TEMATVAL.png" group-title="Albania",Tema TV AL
+http://lordstreams.live:80/live/Delta/Delta/793853.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="teve1.al" tvg-name="Teve 1 AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Teve%201%20AL%20(Copy).png" group-title="Albania",Teve 1 AL
+http://lordstreams.live:80/live/Delta/Delta/793852.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tiptv.al" tvg-name="Tip TV HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Tip%20TV%20AL%20(Copy).png" group-title="Albania",Tip TV HD AL
+http://lordstreams.live:80/live/Delta/Delta/793851.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Tirana TV AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Tirana%20TV%20AL.png" group-title="Albania",Tirana TV AL
+http://lordstreams.live:80/live/Delta/Delta/793850.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="TLC AL" tvg-logo="http://tugapt.com/picons/tlcnl.png" group-title="Albania",TLC AL
+http://lordstreams.live:80/live/Delta/Delta/793849.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="sport3.al" tvg-name="Tring 3+ HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Tring%203+%20HD%20AL%20(Copy).png" group-title="Albania",Tring 3+ HD AL
+http://lordstreams.live:80/live/Delta/Delta/793848.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringfantasy.al" tvg-name="Tring Fantasy AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/tring_fantasy%20(Copy).png" group-title="Albania",Tring Fantasy AL
+http://lordstreams.live:80/live/Delta/Delta/793847.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringhistory.al" tvg-name="Tring History HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/tring%20history%20(Copy).png" group-title="Albania",Tring History HD AL
+http://lordstreams.live:80/live/Delta/Delta/793846.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringkids.al" tvg-name="Tring Kids HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/tringkids%20(Copy).png" group-title="Albania",Tring Kids HD AL
+http://lordstreams.live:80/live/Delta/Delta/793845.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringlife.al" tvg-name="Tring Life HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/tring_life%20(Copy).png" group-title="Albania",Tring Life HD AL
+http://lordstreams.live:80/live/Delta/Delta/793844.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringplanet.al" tvg-name="Tring Planet HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Tring%20Planet%20AL%20(Copy).png" group-title="Albania",Tring Planet HD AL
+http://lordstreams.live:80/live/Delta/Delta/793843.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringshqip.al" tvg-name="Tring Shqip HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Tring%20Shqip%20AL%20(Copy).png" group-title="Albania",Tring Shqip HD AL
+http://lordstreams.live:80/live/Delta/Delta/793842.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Tring Smile HD AL" tvg-logo="" group-title="Albania",Tring Smile HD AL
+http://lordstreams.live:80/live/Delta/Delta/793841.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringsuper.al" tvg-name="Tring Super FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Tring%20Super%20FHD%20AL%20(Copy).png" group-title="Albania",Tring Super FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793840.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringworld.al" tvg-name="Tring World HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Tring%20World%20AL%20(Copy).png" group-title="Albania",Tring World HD AL
+http://lordstreams.live:80/live/Delta/Delta/793839.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Tropoja TV FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Tropoja%20TV%20FHD%20AL.png" group-title="Albania",Tropoja TV FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793838.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Turbo Channel HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Turbo%20Channel%20AL%20(Copy).png" group-title="Albania",Turbo Channel HD AL
+http://lordstreams.live:80/live/Delta/Delta/793837.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="TV Koha AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/TV%20Koha%20AL%20(Copy).png" group-title="Albania",TV Koha AL
+http://lordstreams.live:80/live/Delta/Delta/793836.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tvmitrovica.al" tvg-name="TV Mitrovica AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/TV%20Mitrovica%20AL%20(Copy).png" group-title="Albania",TV Mitrovica AL
+http://lordstreams.live:80/live/Delta/Delta/793835.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="TV Opoja HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/TV%20Opoja%20HD%20AL%20(Copy).png" group-title="Albania",TV Opoja HD AL
+http://lordstreams.live:80/live/Delta/Delta/793834.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="TV Prizreni HD AL" tvg-logo="https://logo.m3uassets.com/tvprizreni.png" group-title="Albania",TV Prizreni HD AL
+http://lordstreams.live:80/live/Delta/Delta/793833.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="TV Shenja AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/TV%20Shenja%20AL%20(Copy).png" group-title="Albania",TV Shenja AL
+http://lordstreams.live:80/live/Delta/Delta/793832.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="TVSH AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/TVSH%20(Copy).png" group-title="Albania",TVSH AL
+http://lordstreams.live:80/live/Delta/Delta/793831.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="VOXup AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/VOXup%20AL%20(Copy).png" group-title="Albania",VOXup AL
+http://lordstreams.live:80/live/Delta/Delta/793830.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="WebStar Aksion HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/webstar%20aksion%20(Copy).png" group-title="Albania",WebStar Aksion HD AL
+http://lordstreams.live:80/live/Delta/Delta/793829.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="X Family HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/X%20Family%20HD%20AL%20(Copy).png" group-title="Albania",X Family HD AL
+http://lordstreams.live:80/live/Delta/Delta/793828.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="X Natyra HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/X%20Natyra%20HD%20AL%20(Copy).png" group-title="Albania",X Natyra HD AL
+http://lordstreams.live:80/live/Delta/Delta/793827.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="X Romance HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/X%20Romance%20HD%20AL%20(Copy).png" group-title="Albania",X Romance HD AL
+http://lordstreams.live:80/live/Delta/Delta/793826.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="zicotv.al" tvg-name="Zico TV FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Zico%20TV%20FHD%20AL%20(Copy).png" group-title="Albania",Zico TV FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793825.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Zjarr TV FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Zjarr%20TV%20FHD%20AL%20(Copy).png" group-title="Albania",Zjarr TV FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793824.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport2.al" tvg-name="Super Sport 2 AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-2-al.png" group-title="Albania",Super Sport 2 AL
+http://lordstreams.live:80/live/Delta/Delta/793823.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport2.al" tvg-name="Super Sport 2 FHD AL [Multi-Audio]" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-2-al.png" group-title="Albania",Super Sport 2 FHD AL [Multi-Audio]
+http://lordstreams.live:80/live/Delta/Delta/793822.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport2.al" tvg-name="Super Sport 2 HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-2-al.png" group-title="Albania",Super Sport 2 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793821.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport3.al" tvg-name="Super Sport 3 AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-3-al.png" group-title="Albania",Super Sport 3 AL
+http://lordstreams.live:80/live/Delta/Delta/793820.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport3.al" tvg-name="Super Sport 3 FHD AL [Multi-Audio]" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-3-al.png" group-title="Albania",Super Sport 3 FHD AL [Multi-Audio]
+http://lordstreams.live:80/live/Delta/Delta/793819.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport3.al" tvg-name="Super Sport 3 HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-3-al.png" group-title="Albania",Super Sport 3 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793818.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport4.al" tvg-name="Super Sport 4 AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-4-al.png" group-title="Albania",Super Sport 4 AL
+http://lordstreams.live:80/live/Delta/Delta/793817.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport4.al" tvg-name="Super Sport 4 FHD AL [Multi-Audio]" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-4-al.png" group-title="Albania",Super Sport 4 FHD AL [Multi-Audio]
+http://lordstreams.live:80/live/Delta/Delta/793816.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport4.al" tvg-name="Super Sport 4 HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-4-al.png" group-title="Albania",Super Sport 4 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793815.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="sport5.al" tvg-name="Super Sport 5 AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-5-al.png" group-title="Albania",Super Sport 5 AL
+http://lordstreams.live:80/live/Delta/Delta/793814.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport5.al" tvg-name="Super Sport 5 FHD AL [Multi-Audio]" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-5-al.png" group-title="Albania",Super Sport 5 FHD AL [Multi-Audio]
+http://lordstreams.live:80/live/Delta/Delta/793813.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport5.al" tvg-name="Super Sport 5 HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-5-al.png" group-title="Albania",Super Sport 5 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793812.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport6.al" tvg-name="Super Sport 6 AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-6-al.png" group-title="Albania",Super Sport 6 AL
+http://lordstreams.live:80/live/Delta/Delta/793811.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport6.al" tvg-name="Super Sport 6 FHD AL [Multi-Audio]" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-6-al.png" group-title="Albania",Super Sport 6 FHD AL [Multi-Audio]
+http://lordstreams.live:80/live/Delta/Delta/793810.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport6.al" tvg-name="Super Sport 6 HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-6-al.png" group-title="Albania",Super Sport 6 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793809.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport7.al" tvg-name="Super Sport 7 AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-7-al.png" group-title="Albania",Super Sport 7 AL
+http://lordstreams.live:80/live/Delta/Delta/793808.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport7.al" tvg-name="Super Sport 7 FHD AL [Multi-Audio]" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-7-al.png" group-title="Albania",Super Sport 7 FHD AL [Multi-Audio]
+http://lordstreams.live:80/live/Delta/Delta/793807.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersportkosova1.al" tvg-name="Super Sport Kosova 1 FHD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-kosova-1-al.png" group-title="Albania",Super Sport Kosova 1 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793806.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersportkosova1.al" tvg-name="Super Sport Kosova 1 HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-kosova-1-al.png" group-title="Albania",Super Sport Kosova 1 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793805.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersportkosova2.al" tvg-name="Super Sport Kosova 2 FHD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-kosova-2-al.png" group-title="Albania",Super Sport Kosova 2 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793804.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersportkosova2.al" tvg-name="Super Sport Kosova 2 HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-kosova-2-al.png" group-title="Albania",Super Sport Kosova 2 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793803.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersportnews.al" tvg-name="Super Sport News AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-1-al.png" group-title="Albania",Super Sport News AL
+http://lordstreams.live:80/live/Delta/Delta/793802.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersport1.al" tvg-name="Super Sport News FHD AL [Multi-Audio]" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-1-al.png" group-title="Albania",Super Sport News FHD AL [Multi-Audio]
+http://lordstreams.live:80/live/Delta/Delta/793801.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="supersportnews.al" tvg-name="Super Sport News HD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/supersport-1-al.png" group-title="Albania",Super Sport News HD AL
+http://lordstreams.live:80/live/Delta/Delta/793800.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringsport1.al" tvg-name="Tring Sport 1 FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Tring%20Sport%201%20FHD%20AL%20(Copy).png" group-title="Albania",Tring Sport 1 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793799.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="arenasport2.al" tvg-name="Tring Sport 1 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Tring%20Sport%201%20FHD%20AL%20(Copy).png" group-title="Albania",Tring Sport 1 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793798.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringsport2.al" tvg-name="Tring Sport 2 AL" tvg-logo="https://i.postimg.cc/P5jz1f1t/Tring-al-sport-2.png" group-title="Albania",Tring Sport 2 AL
+http://lordstreams.live:80/live/Delta/Delta/793797.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringsport2.al" tvg-name="Tring Sport 2 FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Tring%20Sport%202%20FHD%20AL%20(Copy).png" group-title="Albania",Tring Sport 2 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793796.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringsport2.al" tvg-name="Tring Sport 2 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Tring%20Sport%202%20FHD%20AL%20(Copy).png" group-title="Albania",Tring Sport 2 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793795.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringsport3.al" tvg-name="Tring Sport 3 AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/tring%20sport%203%20(Copy).png" group-title="Albania",Tring Sport 3 AL
+http://lordstreams.live:80/live/Delta/Delta/793794.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringsport3.al" tvg-name="Tring Sport 3 FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/tring%20sport%203%20(Copy).png" group-title="Albania",Tring Sport 3 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793793.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringsport4.al" tvg-name="Tring Sport 4 AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/tring%20sport%204%20(Copy).png" group-title="Albania",Tring Sport 4 AL
+http://lordstreams.live:80/live/Delta/Delta/793792.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tringsport4.al" tvg-name="Tring Sport 4 FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Tring%20Sport%204%20AL%20(Copy).png" group-title="Albania",Tring Sport 4 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793791.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Tring Sport News HD AL" tvg-logo="http://sltv-icon.cms-s.com/logo/ALBANIA/TRINGSPORTNEWS.png" group-title="Albania",Tring Sport News HD AL
+http://lordstreams.live:80/live/Delta/Delta/793790.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Kujtesa Sport 1 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/kujtesa-1%20(Copy).png" group-title="Albania",Kujtesa Sport 1 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793789.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Kujtesa Sport 2 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/kutja%20sort%20(Copy).png" group-title="Albania",Kujtesa Sport 2 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793788.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Kujtesa Sport 3 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Kujtesa%20Sport%203%20HD%20AL%20(Copy).png" group-title="Albania",Kujtesa Sport 3 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793787.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="k-sport4.al" tvg-name="Kujtesa Sport 4 HD AL" tvg-logo="https://i.postimg.cc/hv04w0ZZ/Kujtesa-Sport.jpg" group-title="Albania",Kujtesa Sport 4 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793786.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="ksport1.al" tvg-name="K Sport 1 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/k-sport-1-kosovo%20(Copy).png" group-title="Albania",K Sport 1 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793785.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="k-sport2.al" tvg-name="K Sport 2 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/k%20sport%202%20(Copy).png" group-title="Albania",K Sport 2 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793784.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="k-sport3.al" tvg-name="K Sport 3 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/K%20Sport%203%20HD%20AL%20(Copy).png" group-title="Albania",K Sport 3 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793783.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="ksport4.al" tvg-name="K Sport 4 HD AL" tvg-logo="https://i.postimg.cc/hv04w0ZZ/Kujtesa-Sport.jpg" group-title="Albania",K Sport 4 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793782.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtshsport.al" tvg-name="RTSH Sport AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/rtsh-sport-al.png" group-title="Albania",RTSH Sport AL
+http://lordstreams.live:80/live/Delta/Delta/793781.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtshsport.al" tvg-name="RTSH Sport FHD AL" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/albania/rtsh-sport-al.png" group-title="Albania",RTSH Sport FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793780.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="eurosport.al" tvg-name="Eurosport 1 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/EUROSPORT-1%20(Copy).png" group-title="Albania",Eurosport 1 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793779.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="EuroSport 2 HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Eurosport%202%20AL%20(Copy).png" group-title="Albania",EuroSport 2 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793778.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Art Sport 1 FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Art%20Sport%201%20FHD%20AL%20(Copy).png" group-title="Albania",Art Sport 1 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793777.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Art Sport 2 FHD AL" tvg-logo="https://i.pinimg.com/originals/0c/4c/ce/0c4cce090968740942de1de4e0bd0a93.png" group-title="Albania",Art Sport 2 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793776.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Art Sport 3 FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Art%20Sport%203%20FHD%20AL%20(Copy).png" group-title="Albania",Art Sport 3 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793775.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Art Sport 4 FHD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Art%20Sport%204%20FHD%20AL%20(Copy).png" group-title="Albania",Art Sport 4 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793774.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Art Sport 5 FHD AL" tvg-logo="https://i.postimg.cc/9QGNGpzW/ART_Sport_5.png" group-title="Albania",Art Sport 5 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793773.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Art Sport 6 FHD AL" tvg-logo="http://sltv-icon.cms-s.com/logo/ALBANIA/artSport.png" group-title="Albania",Art Sport 6 FHD AL
+http://lordstreams.live:80/live/Delta/Delta/793772.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Doc Sport HD AL" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/countries/albania/Doc%20Sport%20HD%20AL%20(Copy).png" group-title="Albania",Doc Sport HD AL
+http://lordstreams.live:80/live/Delta/Delta/793771.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Sport 1 HD AL" tvg-logo="http://xplatinmedia.com:8080/images/f188211c43989bec73ede1504fab6cb7.png" group-title="Albania",Sport 1 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793770.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Sport 2 HD AL" tvg-logo="" group-title="Albania",Sport 2 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793769.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Sport 3 HD AL" tvg-logo="" group-title="Albania",Sport 3 HD AL
+http://lordstreams.live:80/live/Delta/Delta/793768.m3u8
